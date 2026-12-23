@@ -175,7 +175,7 @@ export const cv: CvData = {
     twitter: 'https://twitter.com/ajimenezdev/',
     linkedin: 'https://www.linkedin.com/in/alvarojimenezmartin/',
     github: 'https://github.com/ajimenezdev/',
-    email: 'ajmjimens@gmail.com',
+    email: 'contact@alvarojimenezmartin.com',
   },
   hobbies: [
     { name: 'Fútbol', icon: 'football' },
